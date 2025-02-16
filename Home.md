@@ -1,4 +1,4 @@
-# Part-4 SQL Window Function & Interview Questions
+# Part-4 SQL Window Function
 
 ### ROW_NUMBER()
 * Assigns a unique sequential number to each row within a partition.
